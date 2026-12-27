@@ -1,0 +1,533 @@
+# Copyright (C) 2026 Creative Software
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-15T15:40:08+00:00\n"
+"Project-Id-Version: Product and Order Sync for DZKOM 1.1.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/product-and-order-sync-for-dzkom\n"
+"X-Domain: product-and-order-sync-for-dzkom\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: product-and-order-sync-for-dzkom.php:3
+msgid "Product and Order Sync for DZKOM"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: product-and-order-sync-for-dzkom.php:4
+msgid "https://www.dzkom.com"
+msgstr ""
+
+#. Description of the plugin
+#: product-and-order-sync-for-dzkom.php:5
+msgid "Import DZKOM products into WooCommerce and send checkout orders containing them to DZKOM, with a Delivered/Retry status column."
+msgstr ""
+
+#. Author of the plugin
+#: product-and-order-sync-for-dzkom.php:12
+msgid "Creative Software"
+msgstr ""
+
+#. Author URI of the plugin
+#: product-and-order-sync-for-dzkom.php:13
+msgid "https://creativesoftware.com.bd"
+msgstr ""
+
+#: includes/class-api-client.php:160
+msgid "The saved API Base URL is not a valid https URL, so no request was sent. Update it to your https shop URL (e.g. https://www.dzkom.com/s/23) in the DZKOM Sync settings and save."
+msgstr ""
+
+#. translators: %s: the HTTP error message.
+#: includes/class-api-client.php:288
+#, php-format
+msgid "Could not reach DZKOM: %s"
+msgstr ""
+
+#: includes/class-api-client.php:320
+msgid "DZKOM returned a response that could not be read."
+msgstr ""
+
+#: includes/class-api-client.php:369
+msgid "Invalid API key (or the shop is missing for this key). Check the API Key and Base URL in the settings."
+msgstr ""
+
+#: includes/class-api-client.php:372
+msgid "The API key is valid, but the shop in the Base URL does not match this key’s shop."
+msgstr ""
+
+#: includes/class-api-client.php:375
+msgid "DZKOM rejected the request (validation failed)."
+msgstr ""
+
+#: includes/class-api-client.php:378
+msgid "Too many requests — DZKOM rate-limited the request. Try again later."
+msgstr ""
+
+#: includes/class-api-client.php:381
+msgid "DZKOM server error. Try again later."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-api-client.php:386
+#, php-format
+msgid "DZKOM request failed (HTTP %d)."
+msgstr ""
+
+#: includes/class-order-columns.php:65
+msgid "DZKOM Sent"
+msgstr ""
+
+#: includes/class-order-columns.php:127
+msgid "Delivered"
+msgstr ""
+
+#: includes/class-order-columns.php:139
+#: includes/class-settings.php:138
+msgid "Retry"
+msgstr ""
+
+#: includes/class-order-columns.php:153
+#: includes/class-product-importer.php:50
+msgid "Security check failed. Reload the page and try again."
+msgstr ""
+
+#: includes/class-order-columns.php:160
+msgid "You do not have permission to retry orders."
+msgstr ""
+
+#: includes/class-order-columns.php:169
+msgid "Missing order ID."
+msgstr ""
+
+#: includes/class-order-columns.php:179
+#: includes/class-order-sync.php:206
+msgid "DZKOM sync failed."
+msgstr ""
+
+#: includes/class-order-sync.php:155
+msgid "DZKOM is not configured. Save the API Base URL and API Key first."
+msgstr ""
+
+#: includes/class-order-sync.php:161
+msgid "Order not found."
+msgstr ""
+
+#: includes/class-order-sync.php:175
+msgid "This order has no DZKOM products, so there is nothing to send."
+msgstr ""
+
+#: includes/class-order-sync.php:183
+msgid "DZKOM sync failed. Check the DZKOM Sync log for details."
+msgstr ""
+
+#: includes/class-order-sync.php:188
+msgid "This order is already being sent to DZKOM. Wait a few seconds, refresh the orders list, and retry only if it is still not delivered."
+msgstr ""
+
+#. translators: 1: product name, 2: number of matching linked products.
+#: includes/class-order-sync.php:436
+#, php-format
+msgid "Exact-name fallback skipped for \"%1$s\": %2$d linked products share that name, so the line was not mapped to any of them."
+msgstr ""
+
+#. translators: %s: comma-separated product names.
+#: includes/class-order-sync.php:621
+#, php-format
+msgid "these lines are DZKOM products but are not linked: %s. Re-import the product(s) to re-link them, then click Retry"
+msgstr ""
+
+#. translators: %s: comma-separated product names.
+#: includes/class-order-sync.php:631
+#, php-format
+msgid "the WooCommerce product for these lines no longer exists: %s. Restore or re-import the product(s), then click Retry"
+msgstr ""
+
+#. translators: %s: blocking reasons.
+#: includes/class-order-sync.php:639
+#, php-format
+msgid "DZKOM sync blocked: %s. Nothing was sent (no partial order)."
+msgstr ""
+
+#. translators: %s: the DZKOM error message.
+#: includes/class-order-sync.php:671
+#, php-format
+msgid "DZKOM sync failed: %s"
+msgstr ""
+
+#. translators: %s: the DZKOM order number.
+#: includes/class-order-sync.php:687
+#, php-format
+msgid "Order sent to DZKOM (DZKOM order %s)."
+msgstr ""
+
+#. translators: %s: comma-separated product names.
+#: includes/class-order-sync.php:706
+#, php-format
+msgid "Not sent to DZKOM (not DZKOM products): %s."
+msgstr ""
+
+#: includes/class-order-sync.php:744
+msgid "DZKOM sync blocked: the order has no DZKOM items to send. Nothing was sent."
+msgstr ""
+
+#: includes/class-order-sync.php:749
+msgid "DZKOM sync blocked: an order line has a quantity below 1. Fix the order quantity, then click Retry. Nothing was sent."
+msgstr ""
+
+#: includes/class-order-sync.php:754
+msgid "DZKOM sync blocked: the order has no customer phone number, which DZKOM requires. Add a billing phone to the order, then click Retry. Nothing was sent."
+msgstr ""
+
+#. translators: 1: sent items JSON, 2: recorded items JSON.
+#: includes/class-order-sync.php:905
+#, php-format
+msgid "Warning: DZKOM recorded different items than sent. Sent: %1$s. DZKOM returned: %2$s. Check the DZKOM order before fulfilling."
+msgstr ""
+
+#. translators: %s: payment method title.
+#: includes/class-order-sync.php:1063
+#, php-format
+msgid "Order from WordPress checkout via %s"
+msgstr ""
+
+#: includes/class-plugin.php:92
+#: product-and-order-sync-for-dzkom.php:113
+msgid "Product and Order Sync for DZKOM needs WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-product-importer.php:57
+msgid "You do not have permission to import products."
+msgstr ""
+
+#: includes/class-product-importer.php:71
+#: includes/class-product-importer.php:113
+msgid "Missing product ID."
+msgstr ""
+
+#: includes/class-product-importer.php:84
+#: includes/class-product-importer.php:336
+msgid "The product could not be imported. Check the DZKOM Sync log for details."
+msgstr ""
+
+#. translators: %d: DZKOM product ID.
+#: includes/class-product-importer.php:128
+#, php-format
+msgid "Product %d could not be found in the DZKOM catalog. It may have been removed or deactivated in DZKOM; click Sync Products to refresh the list."
+msgstr ""
+
+#. translators: 1: DZKOM product ID, 2: number of products searched.
+#: includes/class-product-importer.php:232
+#, php-format
+msgid "Product %1$d could not be located within the first %2$d products returned by DZKOM. Search for it on the Products tab and add it from the search results."
+msgstr ""
+
+#: includes/class-product-importer.php:255
+msgid "The DZKOM product has no ID, so it cannot be imported."
+msgstr ""
+
+#: includes/class-product-importer.php:274
+msgid "The existing WooCommerce product could not be loaded."
+msgstr ""
+
+#. translators: %s: product name.
+#: includes/class-product-importer.php:286
+#, php-format
+msgid "\"%s\" already exists in WooCommerce as a different product type. Delete it first, then import again."
+msgstr ""
+
+#. translators: %d: number of variations that failed.
+#: includes/class-product-importer.php:322
+#, php-format
+msgid "%d variation(s) could not be saved. Check the DZKOM Sync log for details."
+msgstr ""
+
+#. translators: %d: number of images skipped.
+#: includes/class-product-importer.php:816
+#, php-format
+msgid "Skipped %d product image(s): at most 10 images are imported per product."
+msgstr ""
+
+#: includes/class-product-importer.php:850
+msgid "Skipped a product image: only https image URLs are imported."
+msgstr ""
+
+#. translators: %s: image file name.
+#: includes/class-product-importer.php:1418
+#, php-format
+msgid "Skipped an image with an unsupported file type: %s"
+msgstr ""
+
+#: includes/class-product-importer.php:1484
+msgid "Skipped a variation image: only https image URLs are imported."
+msgstr ""
+
+#: includes/class-product-list-table.php:72
+msgid "Image"
+msgstr ""
+
+#: includes/class-product-list-table.php:73
+msgid "Product"
+msgstr ""
+
+#: includes/class-product-list-table.php:74
+msgid "SKU"
+msgstr ""
+
+#: includes/class-product-list-table.php:75
+msgid "Category"
+msgstr ""
+
+#: includes/class-product-list-table.php:76
+msgid "Brand"
+msgstr ""
+
+#: includes/class-product-list-table.php:77
+msgid "Price"
+msgstr ""
+
+#: includes/class-product-list-table.php:78
+msgid "Stock"
+msgstr ""
+
+#: includes/class-product-list-table.php:79
+#: includes/class-settings.php:790
+msgid "Type"
+msgstr ""
+
+#: includes/class-product-list-table.php:80
+msgid "Actions"
+msgstr ""
+
+#: includes/class-product-list-table.php:172
+msgid "No products found. Check the connection settings above, or add products in the DZKOM dashboard."
+msgstr ""
+
+#. translators: %d: stock quantity.
+#: includes/class-product-list-table.php:255
+#, php-format
+msgid "In stock (%d)"
+msgstr ""
+
+#: includes/class-product-list-table.php:262
+msgid "Out of stock"
+msgstr ""
+
+#. translators: %d: number of variants.
+#: includes/class-product-list-table.php:271
+#, php-format
+msgid " (%d variants)"
+msgstr ""
+
+#: includes/class-product-list-table.php:303
+#: includes/class-settings.php:129
+msgid "Already Added"
+msgstr ""
+
+#: includes/class-product-list-table.php:317
+msgid "Add Product"
+msgstr ""
+
+#: includes/class-settings.php:121
+msgid "Add this product?"
+msgstr ""
+
+#: includes/class-settings.php:122
+msgid "Are you sure you want to add this product?"
+msgstr ""
+
+#: includes/class-settings.php:123
+msgid "Yes"
+msgstr ""
+
+#: includes/class-settings.php:124
+msgid "No"
+msgstr ""
+
+#: includes/class-settings.php:125
+msgid "Close"
+msgstr ""
+
+#: includes/class-settings.php:126
+msgid "Adding…"
+msgstr ""
+
+#: includes/class-settings.php:127
+msgid "Product added"
+msgstr ""
+
+#: includes/class-settings.php:128
+msgid "Product updated"
+msgstr ""
+
+#: includes/class-settings.php:130
+msgid "View"
+msgstr ""
+
+#: includes/class-settings.php:131
+msgid "Edit"
+msgstr ""
+
+#: includes/class-settings.php:132
+msgid "Could not add product"
+msgstr ""
+
+#: includes/class-settings.php:133
+#: includes/class-settings.php:739
+msgid "Adding products…"
+msgstr ""
+
+#: includes/class-settings.php:134
+msgid "Products added"
+msgstr ""
+
+#. translators: %1$d: number of products added, %2$d: number that failed.
+#: includes/class-settings.php:136
+#, php-format
+msgid "%1$d product(s) added, %2$d failed."
+msgstr ""
+
+#: includes/class-settings.php:137
+msgid "Retrying…"
+msgstr ""
+
+#: includes/class-settings.php:139
+msgid "DZKOM sync failed"
+msgstr ""
+
+#: includes/class-settings.php:140
+msgid "Select at least one product first."
+msgstr ""
+
+#. translators: %d: number of products selected.
+#: includes/class-settings.php:142
+#, php-format
+msgid "%d product(s) selected"
+msgstr ""
+
+#: includes/class-settings.php:301
+#: includes/class-settings.php:302
+#: includes/class-settings.php:616
+msgid "DZKOM Sync"
+msgstr ""
+
+#: includes/class-settings.php:333
+msgid "DZKOM Connection"
+msgstr ""
+
+#: includes/class-settings.php:340
+msgid "API Base URL"
+msgstr ""
+
+#: includes/class-settings.php:348
+msgid "API Key"
+msgstr ""
+
+#: includes/class-settings.php:359
+msgid "Enter the DZKOM shop details. The product list is on the Products tab once the connection works."
+msgstr ""
+
+#: includes/class-settings.php:372
+msgid "Your DZKOM shop URL, e.g. https://www.dzkom.com/s/23 — the shop ID is taken from this URL, so no separate Shop ID is needed. The URL must start with https://."
+msgstr ""
+
+#: includes/class-settings.php:386
+msgid "Only the last 4 characters of the saved key are shown, and the key is never logged. Leave the masked value as it is to keep the saved key, or paste a new key to replace it."
+msgstr ""
+
+#: includes/class-settings.php:391
+msgid "Clear the saved API key when saving"
+msgstr ""
+
+#: includes/class-settings.php:424
+msgid "The API Base URL was not saved: it must be an https URL with no username, password, query string or fragment (e.g. https://www.dzkom.com/s/23). The previously saved URL was kept."
+msgstr ""
+
+#: includes/class-settings.php:474
+#: includes/class-settings.php:524
+#: includes/class-settings.php:608
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-settings.php:486
+msgid "Save your API Base URL (your shop URL, e.g. https://www.dzkom.com/s/23) and API Key first, then use Sync Products to test the connection."
+msgstr ""
+
+#. translators: %d: number of products unlinked by Reset.
+#: includes/class-settings.php:536
+#, php-format
+msgid "Reset: unlinked %d product(s). Previously added products can be added again."
+msgstr ""
+
+#. translators: %d: number of products unlinked by Reset.
+#: includes/class-settings.php:547
+#, php-format
+msgid "Reset done. %d product(s) unlinked — previously added products can be added again. No WooCommerce products were deleted."
+msgstr ""
+
+#. translators: %d: total number of products in the DZKOM shop.
+#: includes/class-settings.php:589
+#, php-format
+msgid "Connection OK. The DZKOM shop has %d active product(s)."
+msgstr ""
+
+#: includes/class-settings.php:623
+msgid "Settings"
+msgstr ""
+
+#: includes/class-settings.php:629
+msgid "Products"
+msgstr ""
+
+#: includes/class-settings.php:656
+msgid "Save"
+msgstr ""
+
+#: includes/class-settings.php:677
+msgid "DZKOM Products"
+msgstr ""
+
+#: includes/class-settings.php:680
+msgid "Enter your API Base URL and API Key on the Settings tab and save to load the product list."
+msgstr ""
+
+#: includes/class-settings.php:703
+msgid "Add Products"
+msgstr ""
+
+#: includes/class-settings.php:721
+msgid "Sync Products"
+msgstr ""
+
+#: includes/class-settings.php:727
+msgid "Reset will unlink all imported products so they can be added again. No WooCommerce products will be deleted. Continue?"
+msgstr ""
+
+#: includes/class-settings.php:733
+msgid "Reset"
+msgstr ""
+
+#: includes/class-settings.php:746
+msgid "Search products"
+msgstr ""
+
+#: includes/class-settings.php:780
+msgid "Recent Log"
+msgstr ""
+
+#: includes/class-settings.php:783
+msgid "No log entries yet. Failed order syncs and connection errors will appear here."
+msgstr ""
+
+#: includes/class-settings.php:789
+msgid "Time"
+msgstr ""
+
+#: includes/class-settings.php:791
+msgid "Message"
+msgstr ""
